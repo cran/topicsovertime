@@ -1,0 +1,33 @@
+Package: topicsovertime
+Type: Package
+Title: Topics over Time: A Continuous-Time Topic Model
+Version: 0.1.0
+Authors@R: person("Jaeseong", "Choe", email = "cjssoote@gmail.com",
+    role = c("aut", "cre", "cph"))
+Description: Fits the Topics over Time model of Wang and McCallum (2006)
+    <doi:10.1145/1150402.1150450>, a latent Dirichlet allocation style topic
+    model in which each topic also has a Beta distribution over continuous
+    time, so topics are shaped by both word co-occurrence and document
+    timestamps without discretizing time or assuming Markov dynamics.
+    Inference uses collapsed Gibbs sampling implemented in 'C++'. Includes
+    prediction of topic proportions and timestamps for new documents, topic
+    trends over time, and simulation of synthetic corpora.
+License: MIT + file LICENSE
+URL: https://sorrychoe.github.io/topicsovertime/,
+        https://github.com/sorrychoe/topicsovertime
+BugReports: https://github.com/sorrychoe/topicsovertime/issues
+Encoding: UTF-8
+Language: en-US
+Depends: R (>= 4.1.0)
+Imports: graphics, Matrix, methods, Rcpp, stats
+LinkingTo: Rcpp
+Suggests: knitr, quanteda, rmarkdown, testthat (>= 3.0.0)
+VignetteBuilder: knitr
+Config/testthat/edition: 3
+Config/roxygen2/version: 8.1.1
+NeedsCompilation: yes
+Packaged: 2026-11-15 09:49:06 UTC; cjsso
+Author: Jaeseong Choe [aut, cre, cph]
+Maintainer: Jaeseong Choe <cjssoote@gmail.com>
+Repository: CRAN
+Date/Publication: 2026-12-08 10:20:02 UTC
